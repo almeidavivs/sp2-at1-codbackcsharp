@@ -1,0 +1,14 @@
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\obj\Debug\net9.0\Atividade2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\obj\Debug\net9.0\Atividade2.AssemblyInfoInputs.cache
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\obj\Debug\net9.0\Atividade2.AssemblyInfo.cs
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\obj\Debug\net9.0\Atividade2.csproj.CoreCompileInputs.cache
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\bin\Debug\net9.0\Atividade2.exe
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\bin\Debug\net9.0\Atividade2.deps.json
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\bin\Debug\net9.0\Atividade2.runtimeconfig.json
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\bin\Debug\net9.0\Atividade2.dll
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\bin\Debug\net9.0\Atividade2.pdb
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\obj\Debug\net9.0\Atividade2.dll
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\obj\Debug\net9.0\refint\Atividade2.dll
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\obj\Debug\net9.0\Atividade2.pdb
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\obj\Debug\net9.0\Atividade2.genruntimeconfig.cache
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade2\obj\Debug\net9.0\ref\Atividade2.dll

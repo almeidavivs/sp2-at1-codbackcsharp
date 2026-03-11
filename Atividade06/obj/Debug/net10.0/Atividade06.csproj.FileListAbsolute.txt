@@ -1,0 +1,14 @@
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\obj\Debug\net10.0\Atividade06.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\obj\Debug\net10.0\Atividade06.AssemblyInfoInputs.cache
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\obj\Debug\net10.0\Atividade06.AssemblyInfo.cs
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\obj\Debug\net10.0\Atividade06.csproj.CoreCompileInputs.cache
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\bin\Debug\net10.0\Atividade06.exe
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\bin\Debug\net10.0\Atividade06.deps.json
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\bin\Debug\net10.0\Atividade06.runtimeconfig.json
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\bin\Debug\net10.0\Atividade06.dll
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\bin\Debug\net10.0\Atividade06.pdb
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\obj\Debug\net10.0\Atividade06.dll
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\obj\Debug\net10.0\refint\Atividade06.dll
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\obj\Debug\net10.0\Atividade06.pdb
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\obj\Debug\net10.0\Atividade06.genruntimeconfig.cache
+C:\Users\VIVIANE\Documents\PROJETOS PROGRAMAÇÃO\CodBack SP2AT1\Atividade06\obj\Debug\net10.0\ref\Atividade06.dll

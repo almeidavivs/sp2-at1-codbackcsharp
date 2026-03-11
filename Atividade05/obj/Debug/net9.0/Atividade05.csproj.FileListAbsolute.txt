@@ -1,0 +1,14 @@
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\bin\Debug\net9.0\Atividade05.exe
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\bin\Debug\net9.0\Atividade05.deps.json
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\bin\Debug\net9.0\Atividade05.runtimeconfig.json
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\bin\Debug\net9.0\Atividade05.dll
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\bin\Debug\net9.0\Atividade05.pdb
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\obj\Debug\net9.0\Atividade05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\obj\Debug\net9.0\Atividade05.AssemblyInfoInputs.cache
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\obj\Debug\net9.0\Atividade05.AssemblyInfo.cs
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\obj\Debug\net9.0\Atividade05.csproj.CoreCompileInputs.cache
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\obj\Debug\net9.0\Atividade05.dll
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\obj\Debug\net9.0\refint\Atividade05.dll
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\obj\Debug\net9.0\Atividade05.pdb
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\obj\Debug\net9.0\Atividade05.genruntimeconfig.cache
+C:\Users\ead_dev\Documents\VIVIANE_MARIA\Atividade05\obj\Debug\net9.0\ref\Atividade05.dll
